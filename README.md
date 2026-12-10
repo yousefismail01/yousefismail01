@@ -1,78 +1,35 @@
-<h1 align="center">Hi, I'm Yousef Ismail 👋</h1>
+# Yousef Ismail
 
-<p align="center">
-  <b>Full Stack Engineer</b>: I build data-heavy web apps and offline-first mobile apps, end to end<br/>
-  <sub>Deloitte · previously Lockheed Martin Space · Penn State</sub>
-</p>
+**Software Engineer | Full-stack web, mobile & data systems**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,dotnet,postgres,redis,python,fastapi,supabase,flutter,docker,vercel,aws&perline=15" />
-</p>
+I build data-intensive applications and offline-first mobile products, from domain modeling and API design to user interfaces, testing and deployment.
 
----
+My professional experience includes Deloitte and Lockheed Martin Space, with a focus on Angular, TypeScript and .NET microservices. I'm a Penn State graduate.
 
-### 🧭 About me
+[LinkedIn](https://www.linkedin.com/in/yousefaismail/) · [Email](mailto:yismail3110@gmail.com)
 
-- 💼 Full-stack engineer at **Deloitte**, building Angular and TypeScript front ends on .NET Core microservices
-- 🛰️ Previously built software at **Lockheed Martin Space**
-- 🧱 Outside work I take products from idea to production on my own: data pipelines, scoring engines, mobile apps and deploys
-- 🕌 Many of them help Muslims memorize the Quran and stay consistent
+## Selected projects
 
----
+| Project | Engineering highlights |
+| --- | --- |
+| [**Hudhud**](https://github.com/yousefismail01/hudhud) | Quran memorization planner with an adaptive scheduling engine, exponentially decaying memory model, transactional SQLite persistence and unit-tested domain logic. Built with React Native, Expo and TypeScript. |
+| [**AptRight**](https://github.com/yousefismail01/aptright) · [Web app](https://aptright-yousefismail01s-projects.vercel.app) | NYC building reports backed by public records. Incremental Python ETL, PostgreSQL, a deterministic scoring engine, shared Zod contracts and Next.js. |
+| [**testmyhifdh**](https://github.com/yousefismail01/testmyhifdh) · [Web app](https://testmyhifdh.com) | Interactive memorization testing with configurable verse ranges, progressive hints, synchronized audio and word-level highlighting. React and TypeScript. |
+| [**Lawh**](https://github.com/yousefismail01/Lawh) | Quran study and spaced-repetition mobile app with offline-first persistence and Supabase sync; recitation correction is in development. |
+| [**Hayaa**](https://github.com/yousefismail01/hayaa) | Privacy-focused wellness application with a rule-based state engine, encrypted local storage and optional encrypted sync. Flutter and Dart. |
+| [**DeenBuddy**](https://github.com/yousefismail01/deenbuddy) · [Web app](https://deenbuddy.net) | Angular and Supabase application with per-user access controls, habit tracking and data export. |
 
-### 🔨 What I'm working on
+## Engineering interests
 
-- 🪶 **Hudhud for iOS:** finishing the correctness milestone (progress never lost, double-counted or wrongly rewarded), then a dark "lamplight" design system on the way to the App Store
-- 🏢 **AptRight, Phase 1:** adding tenant complaints, litigation, evictions and landlord portfolios to the building report
-- 📖 **Lawh:** word-level AI recitation correction with Whisper and phonetic models
+- **Frontend:** Angular, React, Next.js, TypeScript
+- **Mobile:** React Native, Expo, Flutter, SQLite
+- **Backend & data:** C#, .NET, Node.js, Python, FastAPI, PostgreSQL, Redis
+- **Infrastructure:** Docker, CI/CD, Vercel, Supabase, AWS
 
----
+I care about predictable state transitions, reliable persistence, testable business logic, accessible interfaces and systems whose behavior can be explained and verified.
 
-### 🚀 Featured work
+## Currently building
 
-#### 🪶 [Hudhud](https://github.com/yousefismail01/hudhud) · *iOS app, in active development*
-**Daily Hifz planner that protects what you've memorized before adding anything new.**
-The reciter enters what they know and how much time they have each day. A plan engine and memory model then build each day's plan, putting revision ahead of new material, and reward consistency with streaks and surah emblems. It is fully offline with on-device SQLite and versioned migrations, so a user never loses progress. The planning logic is pure and unit-tested, and a single store is the only code that writes progress.
-- `React Native` `Expo SDK 58` `Expo Router` `SQLite` `Jest` `TypeScript` · iOS first, Android before public launch
+Hudhud, with an emphasis on reliable progress tracking and adaptive review scheduling.
 
-#### 🏢 [AptRight](https://github.com/yousefismail01/aptright) · [live ↗](https://aptright-yousefismail01s-projects.vercel.app)
-**Enter a NYC address and get a sourced report on what city records say about the building.**
-Geocodes the address to its BBL (borough-block-lot number), then classifies and weights HPD violation history, normalizes it per unit, and computes cure rates. It also lists nearby subway complexes and parks with walk times. Every figure links to its source record.
-- **Data engineering:** a cold ETL bootstrap of NYC open data into Postgres, then a daily Vercel Cron that pulls only the ~1% of rows the city changed and rebuilds only the affected buildings (1.3s when nothing changed)
-- **Architecture:** a pnpm monorepo containing a Next.js app, a **pure scoring engine** with no DB, network or clock, and shared zod contracts. Plain SQL migrations, Redis caching, and Docker for CI
-- `TypeScript` `Next.js` `PostgreSQL` `Redis` `Python ETL` `zod` `Vercel Cron`
-
-#### 📖 [Lawh](https://github.com/yousefismail01/Lawh)
-**AI-powered Hifz app with a page-accurate 604-page Madinah Mushaf.**
-It schedules review with SM-2+ spaced repetition and per-ayah strength scores, and guides daily sabaq / sabqi / dhor sessions. Data is offline-first in SQLite and syncs with Supabase. The schema already supports multiple riwayahs, and word-level AI recitation correction (Whisper on a GPU-backed FastAPI service) is in progress.
-- `React Native` `Expo` `Supabase / Postgres + RLS` `FastAPI` `AWS EC2 GPU`
-
-#### 🎯 [testmyhifdh](https://github.com/yousefismail01/testmyhifdh) · [live ↗](https://testmyhifdh.com)
-**Test your memorization: get a random ayah from your range and recite what comes next.**
-You pick a juz, surah or page range with drag-to-select and anchor fill. Hints get progressively stronger (first word, then an audio snippet, then the translation), there are 6 reciters, and a mutashabihat mode drills the ~2,500 ayahs that have similar verses.
-- `TypeScript` `React` · shipped and in use
-
-#### 🌸 [Hayaa](https://github.com/yousefismail01/hayaa)
-**Privacy-first wellness app for Muslim women.** Cycle tracking feeds a purity-state engine that knows the rules of all four madhabs. That state drives prayer obligations, fiqh rulings and guided ghusl, and data is encrypted end to end.
-- `Flutter` `Dart` `encrypted sync`
-
-<sub>More: <a href="https://github.com/yousefismail01/deenbuddy">DeenBuddy</a> (Angular 18 + Supabase 40-day deen tracker, <a href="https://deenbuddy.net">live</a>) · <a href="https://github.com/yousefismail01/tawakkul">Tawakkul</a> (Flutter) · <a href="https://instagram.com/ayatunveiled">@ayatunveiled</a> (automated animated-Quran-reel pipeline)</sub>
-
----
-
-### 🛠️ What I work with
-
-| | |
-|---|---|
-| **Frontend** | React, Next.js (App Router), Angular, TypeScript (strict), Tailwind, charting and data-dense UIs |
-| **Mobile** | React Native / Expo Router, Flutter, offline-first SQLite, Supabase sync |
-| **Backend & data** | Node.js, .NET Core microservices, PostgreSQL (RLS, PL/pgSQL, tuning), Redis, Python ETL, FastAPI |
-| **Infra** | Vercel (Cron), Supabase, AWS EC2, Docker, monorepos (pnpm workspaces), CI |
-| **Practices** | Pure, testable domain logic · schema validation with zod · data you can trace to its source · privacy by design |
-
----
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/yousefaismail/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:yismail3110@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+<sub>Other projects: <a href="https://github.com/yousefismail01/tawakkul">Tawakkul</a> · <a href="https://instagram.com/ayatunveiled">Ayat Unveiled</a></sub>
