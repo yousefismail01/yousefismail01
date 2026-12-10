@@ -20,7 +20,20 @@
 
 ---
 
+### 🔨 What I'm working on
+
+- 🪶 **Hudhud for iOS:** finishing the correctness milestone (progress never lost, double-counted or wrongly rewarded), then a dark "lamplight" design system on the way to the App Store
+- 🏢 **AptRight, Phase 1:** adding tenant complaints, litigation, evictions and landlord portfolios to the building report
+- 📖 **Lawh:** word-level AI recitation correction with Whisper and phonetic models
+
+---
+
 ### 🚀 Featured work
+
+#### 🪶 [Hudhud](https://github.com/yousefismail01/hudhud) · *iOS app, in active development*
+**Daily Hifz planner that protects what you've memorized before adding anything new.**
+The reciter enters what they know and how much time they have each day. A plan engine and memory model then build each day's plan, putting revision ahead of new material, and reward consistency with streaks and surah emblems. It is fully offline with on-device SQLite and versioned migrations, so a user never loses progress. The planning logic is pure and unit-tested, and a single store is the only code that writes progress.
+- `React Native` `Expo SDK 58` `Expo Router` `SQLite` `Jest` `TypeScript` · iOS first, Android before public launch
 
 #### 🏢 [AptRight](https://github.com/yousefismail01/aptright) · [live ↗](https://aptright-yousefismail01s-projects.vercel.app)
 **Enter a NYC address and get a sourced report on what city records say about the building.**
@@ -38,11 +51,6 @@ It schedules review with SM-2+ spaced repetition and per-ayah strength scores, a
 **Test your memorization: get a random ayah from your range and recite what comes next.**
 You pick a juz, surah or page range with drag-to-select and anchor fill. Hints get progressively stronger (first word, then an audio snippet, then the translation), there are 6 reciters, and a mutashabihat mode drills the ~2,500 ayahs that have similar verses.
 - `TypeScript` `React` · shipped and in use
-
-#### 🪶 [Hudhud](https://github.com/yousefismail01/hudhud)
-**Daily Hifz planner that protects what you've memorized before adding anything new.**
-The reciter enters what they know and how much time they have each day. A plan engine and memory model then build each day's plan and reward consistency. Everything is offline in on-device SQLite, the logic has unit tests, and the store is the only code that writes progress.
-- `React Native` `Expo SDK 58` `SQLite` `Jest` · iOS-first
 
 #### 🌸 [Hayaa](https://github.com/yousefismail01/hayaa)
 **Privacy-first wellness app for Muslim women.** Cycle tracking feeds a purity-state engine that knows the rules of all four madhabs. That state drives prayer obligations, fiqh rulings and guided ghusl, and data is encrypted end to end.
